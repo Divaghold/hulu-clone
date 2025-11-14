@@ -1,38 +1,754 @@
-.App {
-  text-align: center;
+body, html {
+  height: 100%;
+  max-width: 100%;
+  background-size: cover;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+
+      .bgColor{
+      background-image: url(images/hulu.jpg);
+      height: 89.5%;
+      width: 100;
+      background-repeat: no-repeat;
+      background-position: center;
+      background-size: cover;
+      position: relative;
+      background-color: rgba(0, 0, 0, 0.5);
+/* 
+      filter: blur(2px);
+      -webkit-filter: blur(2px); */
+      }
+     
+
+
+       nav{
+         background-color: rgba(0, 0, 0, 0.6);
+       }
+
+   
+
+      .bgFlex{
+         display: flex;
+         align-items: center;
+         justify-content: center;
+         gap: 2px;
+         height: 80vh;
+         background-color: rgba(0, 0, 0, 0.6);
+      }
+
+      
+
+      .bgText{
+         color: #fff;
+         display: block;
+      }
+
+     
+     
+      .bgFlex h4{
+         color: rgb(46, 175, 57);
+         font-variant: small-caps;
+         font-size: 1.3rem;
+         text-align: center;
+
+      }
+
+      .bgFlex .h4{
+         margin-right: 3em;
+         padding-bottom: 1em;
+        
+      }
+
+      .bgText h1{
+         width: 500px;
+         font-size: 2.5rem;
+         text-align: center;
+       padding: 0 0 1.2rem 0;
+      }
+
+      .bgText .h1{
+       padding: 0 0 1.2rem 0;
+
+      }
+
+
+      .bgText .btn{
+         width: 26.9vw;
+         margin: 0.5rem 0 0 2em;
+         height: 6.5vh;
+         background-color: rgb(46, 175, 57);
+         font-variant: small-caps;
+         font-size: 1.3rem;
+         border-radius: 10px;
+         border: 1px solid rgb(46, 175, 57);
+         text-align: center;
+      }
+
+      .btns{
+         width: 25.5vw;
+         height: 6.5vh;
+         background-color: rgb(46, 175, 57);
+         font-variant: small-caps;
+         font-size: 1.3rem;
+         border-radius: 10px;
+         border: 1px solid rgb(46, 175, 57);
+         text-align: center;
+         padding-left: 10rem;
+         padding-right: 10rem;
+         margin-top: 0.2em;
+      }
+
+
+      .bgFlex .imageLeft{
+         margin-left: 2em;
+         margin-top: 0.2em;
+      }
+
+      .bgFlex .imageRight{
+         margin-top: 0.5em;
+      }
+
+
+      .bgFlex a{
+         display: block;
+         text-align: center;
+         color: #fff;
+         font-size: 1.4em;
+         padding: 1rem 0 0 0;
+         text-decoration: underline;
+      }
+
+
+      
+      .signUp{
+         float: right;
+         margin: 3rem -2.5em 0 13rem;
+         font-size: 1.7rem;
+         font-variant: small-caps;
+         text-decoration: underline;
+         font-family: verdana;
+         white-space: none;
+      }
+       a span{
+      }
+
+      nav ul{
+         display: flex;
+         justify-content: space-between;
+      }
+
+      nav button{
+      border: none;
+      background-color: inherit;
+      padding: 14px 28px;
+      font-size: 1.3rem;
+      cursor: pointer;
+      display: inline-block;
+      color: #ddd;
+      margin: 1.5rem;
+      border-radius: 12px;
+      }
+
+      nav button:hover{
+         background-color: gray;
+      }
+
+
+      .huluLogo{
+      width: 150px;
+      padding: 14px 28px;
+      margin: 0.5em 0 0 2em;
+     }
+
+      .blockSection{
+         background: linear-gradient(to right, rgb(0, 13, 6), rgb(32, 52, 32), rgb(91, 120, 91), rgb(32, 52, 32));
+         width: 100%;
+         height: 18vh;
+        display: flex;
+        justify-content: space-between;
+      }
+     
+
+      .logoContent{
+         display: flex;
+         align-items: center;
+         justify-content: center;
+         margin: 0 0 0 9rem;
+      }
+
+      .logoContent div{
+         margin: 0 0 0 9rem;
+
+      }
+      .logoContent div h4{
+         padding: 0 0 0.5em 0;
+         font-size: 1.4em;
+         color: rgb(46, 175, 57);
+         font-variant: small-caps;
+      }
+      .logoContent div p{
+         font-size: 2.5rem;
+         color: #fff;
+      }
+
+      .buttons{
+         margin: 3.7em;
+         text-align: center;
+      }
+
+      .buttons button{
+         width: 12vw;
+         height: 6vh;
+         background-color: rgb(46, 175, 57);
+         border: 1px solid  rgb(46, 175, 57);
+         border-radius: 10px;
+         font-size: 1.4rem;
+         font-variant: small-caps;
+      }
+     
+      .buttons div span{
+         font-size: 1rem;
+         color: #ddd;
+         text-decoration: underline;
+      }
+
+      .blockContainer{
+         background: linear-gradient(to bottom, rgb(43, 187, 111), rgb(28, 84, 48), rgb(2, 22, 2));
+         height: 24vh;
+         display: flex;
+         justify-content: center;
+      }
+      .blockContainer div{
+         margin: 3rem;
+         text-align: center;
+      }
+      .blockContainer div h3{
+         padding: 0 0 0.9em 0;
+         font-size: 2.2rem;
+         color: #fff;
+         font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+      }
+      .blockContainer div button{
+         width: 21vw;
+         height: 7vh;
+         background-color: transparent;
+         border: 4px solid #ddd;
+         font-size: 1.3em;
+         color: #fff;
+         font-family: verdana;
+         font-weight: bold;
+      }
+
+
+      .blockBox{
+         background: #000;
+         color: #fff;
+         padding-bottom: 10em;   
+      }
+
+      .blockBoxText{
+     text-align: center;
+     padding: 7em 0 0 0;
+      }
+
+      .blockBoxText h4{
+     font-size: 1.3em;
+     font-family: verdana;
+     font-variant: small-caps;
+     color: rgb(43, 187, 111);
+     line-height: 2;
+      }
+
+      .blockBoxText h1{
+         font-size: 5em;
+     line-height: 2;
+      }
+
+      .blockBoxText p{
+         font-size: 1.7rem;
+         padding-bottom: 3.5em
+      }
+      .blockBoxText p span{
+         display: block;
+      }
+
+      .imageLayout{
+         display: grid;
+         grid-template-columns: 24% 24% 24% 24%;
+        justify-content: center;
+        align-items: center;
+        gap: 15px;
+      }
+
+      .imageLayout img{
+         border-radius: 10px;
+         width: 450px;
+      }
+
+      
+      
+      .imageLayout img:hover{
+         outline: 5px solid #ddd;
+         outline-offset: 7px;
+         background: rgba(0, 0, 0, 0.9);
+      }
+
+      .imageFrist{
+         margin-left: 0.7em;
+      }
+
+      .imageDiv{
+          position: relative;
+          color: white;
+      }
+      .imageDiv .topLeft{
+           position: absolute;
+           top: 8px;
+           left: 16px;
+           line-height: 1.9;
+      }
+
+      .imageDiv .topLeft span{
+         font-size: 1.3rem;
+         font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      }
+
+      .imageDiv .topLeft h3{
+         font-size: 2em;
+         font-family: verdana;
+         font-weight: 300;
+      }
+      .imageDiv p{
+         margin: 1.2em 2rem 0 0;
+         font-size: 1em;
+         color: #535353;
+      }
+      
+
+      .sectionText{
+      width: 50%;
+      margin: auto;
+       text-align: center;
+       margin-top: 12em;
+      }
+
+      .sectionText h4{
+         color: rgb(43, 187, 111);
+         font-size: 1.4em;
+         font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+         line-height: 2;
+      }
+
+      .sectionText h1{
+         font-size: 5em;
+         font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+         line-height: 2;
+
+      }
+
+      .sectionText p{
+       font-size: 1.6em;
+       font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+       padding-bottom: 1.1em;
+      }
+
+
+      .sectionText button{
+         margin-bottom: 20px;
+         width: 15vw;
+         height: 6vh;
+         background-color: rgb(43, 187, 111);
+         border: none;
+         border-radius: 10px;
+         font-size: 1.3em;
+         font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+         font-weight: bold;
+         font-variant: small-caps;
+      }
+
+      .sectionText  .small{
+         font-size: 0.7em;
+       padding-bottom: 1.9em;
+
+      }
+
+      .sectionText a span{
+         font-size: 1.3em;
+         text-decoration: underline;
+         color: #ddd;
+      }
+
+     .bodyImage{
+      font-family: Arial, sans-serif;
+      transition: background-image 1s ease-in-out;
+      height: 120vh;
+      margin: 0;
+      display: flex;
+      justify-content: top;
+      align-items: start;
+      padding: 15em 0 0 15em;
+      background-color: rgba(0, 0, 0, 0.5);
+     }
+
+ 
+    .adsButton{
+      display: flex;
+      gap: 2vw;
+    }
+
+    .btnContent h1{
+      margin: 0.5em 0 0.5em 0;
+      font-size: 4em;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .btnContent p{
+      font-size: 1.4em;
+      font-family:  Verdana;
+      line-height: 1.3;
+      width: 750px;
+    }
+
+    .btnContent p small{
+      font-size: 0.7em;
+    }
+    .btnContent p small a{
+      color: #fff;
+    }
+
+section{
+  
+
+}
+  .buttons-container  .btn {
+      background: none;
+      border: none;
+      color: #aaa8a8;
+      font-size: 1.6rem;
+      font-variant: small-caps;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      font-weight: bold;
+      cursor: pointer;
+      margin: 10px;
+      padding: 0 0 0.8em 0;
+    }
+
+    .btn:focus{
+      border-bottom: 10px solid #fff;
+      color: #fff;
+
+    }
+
+  
+
+.btnContent{
+   padding: 20px;
+   color: white; 
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+
+
+.circle {
+  display: inline-block;
+}
+.circle img{
+   width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    margin: 1.5em 2em 1.5em 0;
+
+}
+
+
+
+
+
+
+
+
+/* Section BlockBoxs */
+.blockBoxs{
+   background: #000;
+   color: #fff;   
+   padding-bottom: 10em;
+}
+     
+
+        .blockOxText{
+         text-align: center;
+         padding: 7em 0 0 0;
+          }
+    
+      .blockOxText h1{
+         font-size: 4em;
+         line-height: 2;
+      }
+
+      .blockOxText p{
+         font-size: 1.4rem;
+         padding-bottom: 2em;
+      }
+      .blockOxText p span{
+         display: block;
+         font-size: 1em;
+         font-weight: bold;
+         font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      }
+
+
+       .blockOxText .buttons{
+         width: 170px;
+         height: 35px;
+         border: none;
+         border-radius: 20px;
+         background-color: rgb(43, 187, 111);
+         font-size: 1.2em;
+         font-variant: small-caps;
+         font-family: verdana;
+       }
+
+
+       .dropbtn {
+         width: 300px;
+         height: 60px;
+         font-size: 1.2em;
+         border: 2px solid var #ddd;
+         border-radius: 50px;
+         background-color: #ddd;
+         color: #000;
+         font-weight: bold;
+      }
+
+       .dropdown {
+         position: relative;
+         display: block;
+       }
+       
+       .dropdown-content {
+         display: none;
+         position: absolute;
+         background-color: #ddd;
+         min-width: 160px;
+         overflow: auto;
+         box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+         z-index: 1;
+       }
+       
+       .dropdown-content a {
+         color: black;
+         padding: 12px 16px;
+         text-decoration: none;
+         display: block;
+       }
+       
+       .dropdown a:hover {background-color: #ddd;}
+ 
+
+       .bgFlexButton{
+         display: flex;
+         align-items: right;
+         justify-content: right;
+         text-align: center;
+         margin-right: 13vw;
+      }
+
+      .bgText h3{
+         font-size: 1.1em;
+         margin: 2vw 0 1em 0;
+      }
+ 
+      .bgText a{
+         text-decoration: none;
+      }
+
+      .bgText a p{
+         margin-top: 0.9em;
+         font-size: 1em;
+         font-family: Verdana;
+         font-weight: bold;
+         color: #fdfefd;
+         font-variant: small-caps;
+      }
+
+      .bgText .btnx{
+         width: 23vw;
+         height: 7.5vh;
+         margin-left: 20px;
+         background-color: #f9fbf9;
+         font-variant: small-caps;
+         font-size: 1.3rem;
+         border-radius: 10px;
+         border: 1px solid #fdfefd;
+         text-align: center;
+      }
+
+.table{
+   width: 75%;
+   margin: auto;
+   padding-top: 4em;
+   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+th{
+   width: 50%;
+}
+
+th, td{
+  padding: 30px 0;
+  font-size: 1.1em;
+  font-weight: 100;  
+}
+
+tr{
+  text-align: left;
+  border-bottom: 1px solid #DDD;
+  border-top: 1px solid #DDD;
+}
+
+.td{
+   text-decoration: line-through;
+}
+.Y::after{
+   content: '__';
+   font-size: 1.6em;
+   padding-left: 1.5em;
+}
+
+.X::after{
+   content: '✔️';
+   font-size: 1.6em;
+   padding-left: 1.5em;
+}
+
+.table .p{
+   padding-left: 3em;
+}
+
+.paraGraph{
+   margin-bottom: 10em;
+   width: 35%;
+   font-size: 0.8em;
+}
+
+.hidden-content {
+  display: none;
+}
+
+.hidden-content.show {
+  display: block;
+}
+
+.hidden-content  h2{
+   font-size: 3em;
+   line-height: 2;
+}
+
+.hidden-content  div{
+   font-size: 1.4em;
+   margin: 0 0 1em 0;
+   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+.boardlineButton{
+  border-bottom: 1px solid #DDD;
+  border-top: 1px solid #DDD;
   display: flex;
-  flex-direction: column;
-  align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  padding: 50px 0 50px 2em;
 }
 
-.App-link {
-  color: #61dafb;
+.toggle-button{
+  border: none;
+  background-color: transparent;
+  color: #ddd;
+  font-size: 1.7em;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.toggle-button i{
+   font-size: 1.4em;
 }
+
+
+
+
+/*Footer Styles  */
+      .bgWhite{
+         background: #fff;
+         color: #000;   
+         padding-bottom: 1em;
+      }
+
+.gridLayout{
+   display: flex;
+   max-width: 76%;
+   margin: auto;
+   justify-content: space-between;
+   padding: 7em 0 10em 0;
+   border-bottom: 2px solid #ddd;
+}
+
+.gridLayout ul{
+   width: 170px;
+   font-size: 1.1em;
+   list-style-type: none;
+   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+   color: #494949;
+   line-height: 1.7;
+}
+
+.gridLayout li{
+   color: #787777;
+}
+
+.gridLayout .title{
+   font-size: 1em;
+   color: #494949;
+   font-weight: bold;
+   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.sectionIcons{
+   max-width: 76.5%;
+   margin: auto;
+   padding: 3em 0;
+}
+
+.sectionIcons ul{
+   display: flex;
+   list-style-type: none;
+   color: #787777;
+   padding: 0.5em 0 1em 0;
+}
+.icons a{
+   font-size: 1.9em;
+   color: #737171;
+   margin-right: 1em;
+}
+
+.sectionIcons li i{
+   font-size: 1.9em;
+   color: #737171;
+   margin-right: 1.5em;
+}
+
+.sectionIcons .footerText li{
+   padding-right: 1em;
+   font-size: 1em;
+   color: #787777;
+   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+   
